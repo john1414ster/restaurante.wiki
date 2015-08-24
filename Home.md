@@ -14,5 +14,14 @@ Crear la siguiente estructura en el root del repositorio de maven:
 
 En el primero descomprimir webutils y genericsdto y en el segundo directorio cdifactory
 
-**Descargar de la aplicación:**
+**Descarga de la aplicación:**
 
+1. Crear un usuario en github.    
+2. Asignar permisos en el github para la descarga y modificación del proyecto (https://github.com/john1414ster/restaurante.git)    
+3. Instalar git en el equipo que se este realizando el desarrollo.   
+4. Por medio del git bash (Ejecutable generado en la instalacion del git) ingresar a un directorio local del equipo donde se desee dejar el codigo de la aplicación.   
+5. Ejecutar el comando: git clone https://github.com/john1414ster/restaurante.git Automaticamente solicitara el usuario y clave para descargar el codigo.   
+6. Compilar y validar el correcto despliegue de la aplicación.   
+7. Validar las siguientes URLs 
+ * http://localhost:8080/wap/restaurante-mobile/
+ * http://localhost:8080/wap/restaurante/
